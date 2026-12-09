@@ -39,6 +39,9 @@ An educational initiative creating engaging learning content for children.
 "GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Sahanagu9&show_icons=true&theme=tokyonight)
 
 "Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Sahanagu9&layout=compact&theme=tokyonight)
+## 🐍 My Contribution Graph
+
+![Contribution Snake](https://raw.githubusercontent.com/Sahanagu9/sahanagu9/output/github-contribution-grid-snake.svg)
 
 🌐 Connect With Me
 
